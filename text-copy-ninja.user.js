@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         Text Copy Ninja
 // @namespace    http://tampermonkey.net/
-// @version      0.1
+// @version      1.0
 // @description  Shows a clipboard icon to copy text when highlighted on Amazon pages
 // @author       kulsid@
-// @match        https://*.*.com/*
+// @match        https://*.google.com/*
+// @match        https://*.amazon.com/*
 // @grant        none
 // @downloadURL  https://github.com/kulsid/tampermonkey-scripts/blob/main/text-copy-ninja.user.js
 // @updateURL    https://github.com/kulsid/tampermonkey-scripts/blob/main/text-copy-ninja.user.js
